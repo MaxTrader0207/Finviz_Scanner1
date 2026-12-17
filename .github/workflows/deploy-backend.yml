@@ -8,6 +8,10 @@ on:
       - ".github/workflows/deploy-backend.yml"
   workflow_dispatch:
 
+# 只給唯讀權限：這個 workflow 不需要寫入 repo
+permissions:
+  contents: read
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
